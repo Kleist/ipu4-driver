@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "points": [
+    {
+      "ts": "2026-11-21T18:21:45Z",
+      "sha": "f34ef0342ceb9d407e01af31bba7185519499101",
+      "vm_smoke_run_id": "44916924410",
+      "vm_ipu6_run_id": "44916924543",
+      "coverage": {
+        "lines_pct": 37.9,
+        "functions_pct": 49.0
+      },
+      "mmio": {
+        "unimplemented": 0,
+        "value_mismatch": 11,
+        "extra_in_qemu": 8
+      },
+      "registers": {
+        "doc": 0,
+        "inferred": 36,
+        "guess": 18
+      },
+      "upstream_diff": {
+        "files_differ": 29,
+        "hunks": 271
+      },
+      "target_divergence": 378,
+      "ladder_coverage": {
+        "ipu4-out-of-tree/ipu4": 45.5,
+        "ipu4p/ipu4p": 47.4,
+        "ipu6/ipu6": 53.2,
+        "ipu4-patches/ipu4": 43.9,
+        "ipu4-patches/ipu4p": 46.7,
+        "ipu4-patches/ipu6": 47.5
+      }
+    },
+    {
+      "ts": "2026-11-21T18:38:33Z",
+      "sha": "7915e62607fc805e0d4a52d922578e6a29400724",
+      "vm_smoke_run_id": "44935063796",
+      "vm_ipu6_run_id": "44935063716",
+      "coverage": {
+        "lines_pct": 37.9,
+        "functions_pct": 49.0
+      },
+      "mmio": {
+        "unimplemented": 0,
+        "value_mismatch": 11,
+        "extra_in_qemu": 8
+      },
+      "registers": {
+        "doc": 0,
+        "inferred": 36,
+        "guess": 18
+      },
+      "upstream_diff": {
+        "files_differ": 29,
+        "hunks": 271
+      },
+      "target_divergence": 360,
+      "ladder_coverage": {
+        "ipu4-out-of-tree/ipu4": 45.5,
+        "ipu4p/ipu4p": 47.4,
+        "ipu6/ipu6": 53.2,
+        "ipu4-patches/ipu4": 43.9,
+        "ipu4-patches/ipu4p": 46.7,
+        "ipu4-patches/ipu6": 47.5
+      }
+    },
+    {
+      "ts": "2026-11-25T17:32:41Z",
+      "sha": "ae778fe5a8b5236d77c96553d85a3457a66cd4fc",
+      "vm_smoke_run_id": "44939764745",
+      "vm_ipu6_run_id": "44939764806",
+      "coverage": {
+        "lines_pct": 37.9,
+        "functions_pct": 49.0
+      },
+      "mmio": {
+        "unimplemented": 0,
+        "value_mismatch": 11,
+        "extra_in_qemu": 8
+      },
+      "registers": {
+        "doc": 0,
+        "inferred": 36,
+        "guess": 18
+      },
+      "upstream_diff": {
+        "files_differ": 29,
+        "hunks": 271
+      },
+      "target_divergence": 360,
+      "ladder_coverage": {
+        "ipu4-out-of-tree/ipu4": 45.5,
+        "ipu4p/ipu4p": 47.4,
+        "ipu6/ipu6": 53.2,
+        "ipu4-patches/ipu4": 43.9,
+        "ipu4-patches/ipu4p": 46.7,
+        "ipu4-patches/ipu6": 47.5
+      }
+    },
+    {
+      "ts": "2026-11-27T16:54:57Z",
+      "sha": "7bcf2bed6d6627099c3c6d633982ea035e20631e",
+      "vm_smoke_run_id": "45672764336",
+      "vm_ipu6_run_id": "45672764301",
+      "coverage": {
+        "lines_pct": 37.9,
+        "functions_pct": 49.0
+      },
+      "mmio": {
+        "unimplemented": 0,
+        "value_mismatch": 11,
+        "extra_in_qemu": 8
+      },
+      "registers": {
+        "doc": 0,
+        "inferred": 36,
+        "guess": 18
+      },
+      "upstream_diff": {
+        "files_differ": 29,
+        "hunks": 271
+      },
+      "target_divergence": 360,
+      "ladder_coverage": {
+        "ipu4-out-of-tree/ipu4": 45.5,
+        "ipu4p/ipu4p": 47.4,
+        "ipu6/ipu6": 53.2,
+        "ipu4-patches/ipu4": 43.9,
+        "ipu4-patches/ipu4p": 46.7,
+        "ipu4-patches/ipu6": 47.5
+      }
+    },
+    {
+      "ts": "2026-11-28T08:52:01Z",
+      "sha": "b9d3e7039aad1dae06c1eaa0ad57cd728b6cc3ff",
+      "vm_smoke_run_id": "45672764336",
+      "vm_ipu6_run_id": "45672764301",
+      "coverage": {
+        "lines_pct": 37.9,
+        "functions_pct": 49.0
+      },
+      "mmio": {
+        "unimplemented": 0,
+        "value_mismatch": 11,
+        "extra_in_qemu": 8
+      },
+      "registers": {
+        "doc": 0,
+        "inferred": 36,
+        "guess": 18
+      },
+      "upstream_diff": {
+        "files_differ": 29,
+        "hunks": 271
+      },
+      "target_divergence": 360,
+      "ladder_coverage": {
+        "ipu4-out-of-tree/ipu4": 45.5,
+        "ipu4p/ipu4p": 47.4,
+        "ipu6/ipu6": 53.2,
+        "ipu4-patches/ipu4": 43.9,
+        "ipu4-patches/ipu4p": 46.7,
+        "ipu4-patches/ipu6": 47.5
+      }
+    },
+    {
+      "ts": "2026-11-29T15:49:58Z",
+      "sha": "c2f085255e8bc111e41fcd75fc7bd64db8f7b9b1",
+      "vm_smoke_run_id": "46127631777",
+      "vm_ipu6_run_id": "46127631595",
+      "coverage": {
+        "lines_pct": 37.9,
+        "functions_pct": 49.0
+      },
+      "mmio": {
+        "unimplemented": 0,
+        "value_mismatch": 11,
+        "extra_in_qemu": 8
+      },
+      "registers": {
+        "doc": 0,
+        "inferred": 36,
+        "guess": 18
+      },
+      "upstream_diff": {
+        "files_differ": 29,
+        "hunks": 270
+      },
+      "target_divergence": 360,
+      "ladder_coverage": {
+        "ipu4-out-of-tree/ipu4": 45.5,
+        "ipu4p/ipu4p": 47.4,
+        "ipu6/ipu6": 53.2,
+        "ipu4-patches/ipu4": 43.9,
+        "ipu4-patches/ipu4p": 46.7,
+        "ipu4-patches/ipu6": 47.5
+      }
+    },
+    {
+      "ts": "2026-11-30T17:19:35Z",
+      "sha": "3b434236e004d0a8165829c0bff3b880ee45a608",
+      "vm_smoke_run_id": "45215028003",
+      "vm_ipu6_run_id": "46127631595",
+      "coverage": {
+        "lines_pct": 37.8,
+        "functions_pct": 48.8
+      },
+      "mmio": {
+        "unimplemented": 0,
+        "value_mismatch": 11,
+        "extra_in_qemu": 8
+      },
+      "registers": {
+        "doc": 0,
+        "inferred": 36,
+        "guess": 18
+      },
+      "upstream_diff": {
+        "files_differ": 29,
+        "hunks": 270
+      },
+      "target_divergence": 360,
+      "ladder_coverage": {
+        "ipu4-out-of-tree/ipu4": 45.5,
+        "ipu4p/ipu4p": 47.4,
+        "ipu6/ipu6": 53.2,
+        "ipu4-patches/ipu4": 43.9,
+        "ipu4-patches/ipu4p": 46.7,
+        "ipu4-patches/ipu6": 47.5
+      }
+    }
+  ]
+}
