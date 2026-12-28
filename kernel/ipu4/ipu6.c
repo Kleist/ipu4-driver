@@ -408,10 +408,13 @@ static void ipu6_internal_pdata_init(struct ipu6_device *isp)
 		isys_ipdata.csi2.nports = 4;
 	}
 
+	if (IS_IPU7P5(isp))
+		isys_ipdata.csi2.nports = 3;
+
 	if (IS_IPU8(isp)) {
 		isys_ipdata.csi2.gpreg = IPU8_IS_IO_CSI2_GPREGS_BASE;
 		isys_ipdata.csi2.gpreg_stride = IPU8_IS_IO_CSI2_GPREGS_STRIDE;
-		isys_ipdata.csi2.nports = 4;
+		isys_ipdata.csi2.nports = 3;
 	}
 #endif
 }
@@ -1052,7 +1055,7 @@ module_pci_driver(ipu6_pci_driver);
 MODULE_IMPORT_NS("INTEL_IPU_BRIDGE");
 MODULE_AUTHOR("Sakari Ailus <sakari.ailus@linux.intel.com>");
 MODULE_AUTHOR("Tianshu Qiu <tian.shu.qiu@intel.com>");
-MODULE_AUTHOR("Bingbu Cao <bingbu.cao@intel.com>");
+MODULE_AUTHOR("Bingbu Cao");
 MODULE_AUTHOR("Qingwu Zhang <qingwu.zhang@intel.com>");
 MODULE_AUTHOR("Yunliang Ding <yunliang.ding@intel.com>");
 MODULE_AUTHOR("Hongju Wang");
